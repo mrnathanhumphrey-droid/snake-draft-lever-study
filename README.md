@@ -196,6 +196,39 @@ None of these are in the headline result because they were caught. That's the po
   ADP mispricing (+0.44 year-over-year). The way to use it is a gentle re-rank of your
   board, not blowing draft capital to reach for it.
 
+## A note on auctions — the other half
+
+Snake and auction drafts look like the same game but reward opposite instincts,
+and the auction result is the more interesting one, so it's worth saying.
+
+In a snake draft the order is fixed and the lesson is "take the best player
+available" — the finding above. An **auction** removes the order: everyone can
+bid on everyone, so the question isn't *who's left*, it's *what you can win
+cheaply*. I ran the same leak-free style of analysis there, and it surprised me:
+
+**You don't pick a build in an auction — the build picks you.** The right play
+is to bid to a player's value and let the roster tell you what it's becoming.
+Whichever strong player you happen to win *below* his price becomes your
+**anchor**, and your category identity crystallizes around him. Punting a
+category isn't a plan you bring to the draft — it *emerges* from the anchor you
+land and the value that falls to you.
+
+A large simulation across every seat bore this out cleanly: cluster the
+draft-decision states and the winning build identity skews hard by regime. The
+early-draft regimes — right when an anchor lands — are overwhelmingly a *single*
+identity (close to 90% a **punt-assists** build); the late-draft regime, with
+few roster slots left and the budget spent, swings to **punt-FT%/3PM** and
+**punt-FG%** builds instead. The build was never declared. It fell out of what
+got won, and when.
+
+So the two halves rhyme. In both formats the edge isn't a strategy you impose on
+an empty roster — it's disciplined value-taking, and letting the build emerge.
+Reach for a pre-committed plan and you leave value (and wins) on the board.
+
+If this is your kind of thing, it came out of the drafting and projection tools
+I build at **[resolveresearcher.com](https://resolveresearcher.com)** — that's
+where the live models actually run. Always happy to talk shop.
+
 ## What's in this repo
 
 - `README.md` — this writeup.
